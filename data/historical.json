@@ -1,19 +1,5 @@
 [
   {
-    "timestamp": "2026-11-08T10:03:23.822Z",
-    "currentPower": 6.38,
-    "todayEnergy": 32.11,
-    "circuits": [],
-    "rawData": {}
-  },
-  {
-    "timestamp": "2026-11-08T16:29:00.046Z",
-    "currentPower": 6.38,
-    "todayEnergy": 27.68,
-    "circuits": [],
-    "rawData": {}
-  },
-  {
     "timestamp": "2026-11-08T20:54:52.426Z",
     "currentPower": 6.38,
     "todayEnergy": 27.68,
@@ -773,6 +759,13 @@
     "timestamp": "2026-12-08T06:43:34.922Z",
     "currentPower": 6.38,
     "todayEnergy": 38.25,
+    "circuits": [],
+    "rawData": {}
+  },
+  {
+    "timestamp": "2026-12-08T19:26:32.293Z",
+    "currentPower": 6.38,
+    "todayEnergy": 16.19,
     "circuits": [],
     "rawData": {}
   }
