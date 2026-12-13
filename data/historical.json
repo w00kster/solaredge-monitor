@@ -1,33 +1,5 @@
 [
   {
-    "timestamp": "2026-11-12T17:45:40.116Z",
-    "currentPower": 6.38,
-    "todayEnergy": 34.34,
-    "circuits": [],
-    "rawData": {}
-  },
-  {
-    "timestamp": "2026-11-12T17:49:44.250Z",
-    "currentPower": 6.38,
-    "todayEnergy": 34.34,
-    "circuits": [],
-    "rawData": {}
-  },
-  {
-    "timestamp": "2026-11-12T23:00:39.335Z",
-    "currentPower": 6.38,
-    "todayEnergy": 34.34,
-    "circuits": [],
-    "rawData": {}
-  },
-  {
-    "timestamp": "2026-11-13T00:59:48.033Z",
-    "currentPower": 6.38,
-    "todayEnergy": 34.34,
-    "circuits": [],
-    "rawData": {}
-  },
-  {
     "timestamp": "2026-11-13T07:49:32.404Z",
     "currentPower": 6.38,
     "todayEnergy": 34.34,
@@ -731,6 +703,13 @@
     "timestamp": "2026-12-12T10:29:33.587Z",
     "currentPower": 6.38,
     "todayEnergy": 34.33,
+    "circuits": [],
+    "rawData": {}
+  },
+  {
+    "timestamp": "2026-12-13T01:42:31.403Z",
+    "currentPower": 6.38,
+    "todayEnergy": 36.56,
     "circuits": [],
     "rawData": {}
   }
