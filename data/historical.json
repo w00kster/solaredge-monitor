@@ -733,5 +733,12 @@
     "todayEnergy": 20.82,
     "circuits": [],
     "rawData": {}
+  },
+  {
+    "timestamp": "2026-12-24T16:57:02.034Z",
+    "currentPower": 6.38,
+    "todayEnergy": 31.42,
+    "circuits": [],
+    "rawData": {}
   }
 ]
