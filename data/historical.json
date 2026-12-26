@@ -1,12 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26T02:44:37.053Z",
-    "currentPower": 6.38,
-    "todayEnergy": 18.56,
-    "circuits": [],
-    "rawData": {}
-  },
-  {
     "timestamp": "2026-11-26T12:08:01.437Z",
     "currentPower": 6.38,
     "todayEnergy": 18.56,
@@ -757,6 +750,13 @@
   },
   {
     "timestamp": "2026-12-25T23:49:56.209Z",
+    "currentPower": 6.38,
+    "todayEnergy": 33.85,
+    "circuits": [],
+    "rawData": {}
+  },
+  {
+    "timestamp": "2026-12-26T05:24:11.231Z",
     "currentPower": 6.38,
     "todayEnergy": 33.85,
     "circuits": [],
